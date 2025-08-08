@@ -1,0 +1,28 @@
+body{
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px;
+    padding-top: 120px;
+    background-image: url("https://i.pinimg.com/1200x/19/a2/8c/19a28c9752629b040ec3457d8d64fc13.jpg");
+    background-size: cover;
+}
+
+p{
+    padding-top: 20px;
+    padding-bottom: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #a42a8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
